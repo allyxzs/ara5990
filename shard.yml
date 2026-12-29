@@ -1,0 +1,10 @@
+name: ara5990
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Energy & Autonomy Planner — Solar energy planner for the property (ARA 5990, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5990:
+    main: src/main.cr
